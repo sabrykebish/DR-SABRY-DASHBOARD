@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DR SABRY KEBISH DASHBOARD PRO</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <header>
+        <div class="logo-title">
+            <h1>🧴 DR SABRY KEBISH DASHBOARD PRO</h1>
+            <p>نشاط: مستحضرات تجميل</p>
+        </div>
+        <div class="date-time" id="dateTime"></div>
+    </header>
+
+    <section class="kpi-cards">
+        <div class="card">
+            <h3>💰 إجمالي الإيرادات</h3>
+            <p id="totalRevenue">0</p>
+            <span class="trend up">↑ 0%</span>
+        </div>
+        <div class="card">
+            <h3>📈 إجمالي الأرباح</h3>
+            <p id="totalProfit">0</p>
+            <span class="trend up">↑ 0%</span>
+        </div>
+        <div class="card">
+            <h3>📉 إجمالي المصروفات</h3>
+            <p id="totalExpenses">0</p>
+            <span class="trend up">↑ 0%</span>
+        </div>
+        <div class="card">
+            <h3>💵 رصيد الخزنة</h3>
+            <p id="cashBalance">0</p>
+            <span class="trend stable">● مستقر</span>
+        </div>
+    </section>
+
+    <section class="charts-row">
+        <div class="chart-box">
+            <h3>📊 الأرباح الشهرية</h3>
+            <canvas id="monthlyProfitChart" width="300" height="200"></canvas>
+        </div>
+        <div class="chart-box">
+            <h3>🧩 توزيع المصروفات</h3>
+            <canvas id="expensesPieChart" width="300" height="200"></canvas>
+        </div>
+    </section>
+
+    <section class="inventory-section">
+        <h3>📦 حركة المخزون – تصنيف سرعة الدوران</h3>
+        <table id="inventoryTable">
+            <thead>
+                <tr>
+                    <th>كود الصنف</th>
+                    <th>اسم الصنف</th>
+                    <th>الكمية الحالية</th>
+                    <th>أيام التغطية</th>
+                    <th>الحالة</th>
+                </tr>
+            </thead>
+            <tbody id="inventoryBody">
+                <tr>
+                    <td colspan="5" style="text-align:center; padding:20px;">
+                        جاري تحميل البيانات...
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

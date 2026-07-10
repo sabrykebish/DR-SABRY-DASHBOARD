@@ -1,0 +1,20 @@
+{
+  "companyName": "DR SABRY KEBISH DASHBOARD PRO",
+  "activity": "مستحضرات تجميل",
+  "totalRevenue": 125430,
+  "totalProfit": 49600,
+  "totalExpenses": 75830,
+  "cashBalance": 12500,
+  "inventory": [
+    { "code": "ITEM-001", "name": "أحمر شفاه سائل", "stock": 25, "daysCoverage": 12 },
+    { "code": "ITEM-002", "name": "كريم أساس", "stock": 18, "daysCoverage": 8 },
+    { "code": "ITEM-003", "name": "مسكرة", "stock": 30, "daysCoverage": 45 },
+    { "code": "ITEM-004", "name": "ظلال عيون", "stock": 12, "daysCoverage": 85 },
+    { "code": "ITEM-005", "name": "كحل", "stock": 22, "daysCoverage": 20 },
+    { "code": "ITEM-006", "name": "شامبو", "stock": 14, "daysCoverage": 10 },
+    { "code": "ITEM-007", "name": "بلسم", "stock": 10, "daysCoverage": 38 },
+    { "code": "ITEM-008", "name": "كريم ترطيب", "stock": 8, "daysCoverage": 92 },
+    { "code": "ITEM-009", "name": "زيت عطري", "stock": 6, "daysCoverage": 110 },
+    { "code": "ITEM-010", "name": "ماسك وجه", "stock": 9, "daysCoverage": 75 }
+  ]
+}
